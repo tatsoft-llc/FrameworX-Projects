@@ -124,6 +124,12 @@ commissioning judgment deserve the most-capable tier. (Tiers, not model names: m
   - **Solutions live in `Sites/<Name>/Solutions/`**: pass `output_folder` to `create_solution`; do not let it
     default into `Documents\FrameworX\Solutions`. See `Conventions/Solution-File-Placement.md`.
 
+### Writing code (Script Tasks, Script Classes, display CodeBehind, standalone utilities)
+
+- Code work runs at high effort, extra high when it's complex. A first pass is never the final code.
+- Every piece of code goes through the code-review skill. A major finding means fix it and review again, up
+  to 3 passes. If a major is still there after the third pass, stop and hand it to a person.
+
 ## Report MCP findings: workarounds AND limits
 
 When a session hits a result that doesn't match what the call promised (a write whose effect you can't read
